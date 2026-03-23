@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ownerinspections-au.github.io/owner-inspections-ns-6c977/sitemap.xml
+Sitemap: https://owner-inspections-ns-6c977.pages.dev/sitemap.xml
